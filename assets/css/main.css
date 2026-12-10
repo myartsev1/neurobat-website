@@ -585,19 +585,25 @@ body.is-loaded .hero-scroll { opacity: 1; }
 .pub-press .k { opacity: 0.55; margin-right: 5px; }
 .pub-press a { border-bottom: 1px solid rgba(237,233,223,0.16); padding-bottom: 1px; white-space: nowrap; transition: color 0.25s ease, border-color 0.25s ease; }
 .pub-press a:hover { color: var(--gold-bright); border-color: rgba(232,195,74,0.55); }
-.press-line a { color: var(--ink-dim); border-bottom: 1px solid rgba(201,162,39,0.35); transition: color 0.3s ease; }
-.press-line a:hover { color: var(--gold-bright); }
+/* ---------- Profile press rail ---------- */
+.press-rail { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+.pr-kicker { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); margin: 0 0 5px; }
+.pr-item { display: block; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.pr-item:last-of-type { border-bottom: 0; padding-bottom: 2px; }
+.pr-t { display: block; font-size: 14.5px; line-height: 1.45; color: var(--ink-dim); transition: color 0.3s ease; }
+.pr-item:hover .pr-t { color: var(--ink); }
+.pr-s { display: block; margin-top: 3px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-faint); }
 
 /* ---------- Profile lecture card ---------- */
-.lecture-media { display: block; margin-top: 18px; }
+.lecture-media { display: block; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
 .lecture-media .lm-thumb { display: block; aspect-ratio: 16/9; position: relative; }
 .lecture-media .lm-play { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 12px; }
 .lecture-media .lm-play .ring { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(232, 195, 74, 0.75); background: rgba(8, 11, 20, 0.55); color: var(--gold-bright); display: flex; align-items: center; justify-content: center; transition: transform 0.3s ease, background 0.3s ease; }
 .lecture-media .lm-play svg { margin-left: 3px; }
 .lecture-media:hover .lm-play .ring { transform: scale(1.08); background: rgba(8, 11, 20, 0.78); }
-.lecture-media .lm-cap { display: block; margin-top: 13px; }
-.lecture-media .lc-kicker { display: block; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); }
-.lecture-media .lc-title { display: block; margin-top: 5px; font-size: 14.5px; line-height: 1.45; color: var(--ink-dim); transition: color 0.3s ease; }
+.lecture-media .lm-cap { display: block; margin-top: 11px; }
+.lecture-media .lc-kicker { display: block; margin-bottom: 9px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); }
+.lecture-media .lc-title { display: block; font-size: 14.5px; line-height: 1.45; color: var(--ink-dim); transition: color 0.3s ease; }
 .lecture-media:hover .lc-title { color: var(--ink); }
 
 /* ---------- People ---------- */
