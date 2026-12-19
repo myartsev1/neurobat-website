@@ -998,7 +998,8 @@ a.album-tile { display: block; }
 
 /* ---------- Misc ---------- */
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
-@media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+.two-col.profile-cols { align-items: start; grid-template-columns: 0.8fr 1.2fr; }
+@media (max-width: 900px) { .two-col, .two-col.profile-cols { grid-template-columns: 1fr; } }
 .mono-note { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.1em; color: var(--ink-faint); line-height: 2; }
 .funders { display: flex; flex-wrap: wrap; gap: 12px; }
 .funders span {
