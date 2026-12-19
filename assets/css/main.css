@@ -606,6 +606,12 @@ body.is-loaded .hero-scroll { opacity: 1; }
 .lecture-media .lc-title { display: block; font-size: 14.5px; line-height: 1.45; color: var(--ink-dim); transition: color 0.3s ease; }
 .lecture-media:hover .lc-title { color: var(--ink); }
 
+/* ---------- Bluesky links ---------- */
+.bsky-link { display: inline-flex; align-items: center; gap: 9px; margin-top: 16px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; color: var(--ink-dim); transition: color 0.3s ease; }
+.bsky-link svg { width: 14px; height: 12.4px; flex: none; color: #1185FE; }
+.bsky-link:hover { color: var(--gold-bright); }
+.footer .bsky-ic { width: 13px; height: 11.5px; margin-right: 8px; vertical-align: -1px; color: #1185FE; }
+
 /* ---------- People ---------- */
 .people-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 @media (max-width: 980px) { .people-grid { grid-template-columns: repeat(2, 1fr); } }
